@@ -1,0 +1,16 @@
+@use "./variables" as *;
+@use "./mixins" as *;
+
+/* -------------------------
+   Container Styles Here
+-----------------------------*/
+
+@media (min-width: 1800px) {
+  .container,
+  .container-xl {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box !important;
+  }
+}

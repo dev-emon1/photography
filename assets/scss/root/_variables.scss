@@ -1,0 +1,58 @@
+// -------------------------
+// Font Families
+$font-poppins: "Poppins Regular", sans-serif;
+$font-poppins-medium: "Poppins Medium", sans-serif;
+$font-poppins-semibold: "Poppins SemiBold", sans-serif;
+$font-poppins-bold: "Poppins Bold", sans-serif;
+
+$font-bebas: "Bebas Neue", sans-serif;
+$font-bebas-medium: "Bebas Neue Medium", sans-serif;
+$font-bebas-bold: "Bebas Neue Bold", sans-serif;
+
+$font-rox: "Roxborough-CF-Regular", serif;
+$font-rox-medium: "Roxborough-CF-Medium", serif;
+$font-rox-semibold: "Roxborough-CF-SemiBold", serif;
+$font-rox-bold: "Roxborough-CF-Bold", serif;
+
+// -------------------------
+// Colors
+// -------------------------
+:root {
+  --main-color: #0ca799;
+  --main-color-hover: #0d9b8f;
+  --black: #030605;
+  --light: #fafafa;
+  --white-soft: #f9f4f2;
+  --dark: #142922;
+  --muted: #5d4d66;
+  --gray: #cbd5e1;
+  --white: #ffffff;
+  --muted-2: #424241;
+  --dark-gray: #666666;
+  --text-light: #fafafa;
+  --rating-1: #eab308;
+  --rating-2: #fef08a;
+}
+
+$main-color: var(--main-color);
+$main-color-hover: var(--main-color-hover);
+$black: var(--black);
+$light: var(--light);
+$white-soft: var(--white-soft);
+$dark: var(--dark);
+$muted: var(--muted);
+$gray: var(--gray);
+$white: var(--white);
+$muted-2: var(--muted-2);
+$dark-gray: var(--dark0-gray);
+$text-light: var(--text-light);
+$rating-1: var(--rating-1);
+$rating-2: var(--rating-2);
+// -------------------------
+
+// -------------------------
+// Shadows
+// -------------------------
+$shadow-sm: 0 10px 20px rgba(0, 0, 0, 0.05);
+$shadow-md: 0 20px 40px rgba(0, 0, 0, 0.05);
+$shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.05);

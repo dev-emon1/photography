@@ -1,0 +1,42 @@
+/*-----------------------------------------------------------------
+Theme Name: Photography Blog Template
+Author: themefrey
+Author URI:
+Version: 1.0.0 
+Description:Photography Blog Template - A Creative Photography Blog Template
+-------------------------------------------------------------------
+ CSS TABLE OF CONTENTS
+------------------------------------------------------------------- 
+1. Common
+2. Header
+3. Hero
+4. Video
+5. Brand
+6. About
+7. Meanmenu
+8. Title
+9. Service
+10. Project
+11. Testimonial
+12. Contact
+13. Blog
+14. Pricing
+15. WCU
+16. Team
+17. FAQ
+18. Work Process
+19. Error
+20. Footer
+------------------------------------------------------------------*/
+// sass --watch assets/scss/main.scss:assets/css/main.css
+
+// Import root styles (variables, mixins, typography, etc.)
+@use "./root/index" as *;
+
+// ====== Header Start ======//
+@use "./components/header1";
+// ====== Header End ======//
+
+// ====== Banner Start ======//
+@use "./components/home1";
+// ====== Banner End ======//

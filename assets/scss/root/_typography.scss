@@ -1,0 +1,159 @@
+@use "../root/variables" as *;
+@use "../root/mixins" as *;
+
+/* --------------------------------------------
+    Template Default Fonts & Fonts Styles
+ ---------------------------------------------- */
+
+//  Poppins Font Family
+@font-face {
+  font-family: "Poppins light";
+  src: url("../assets/webfonts/poppins/Poppins-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Poppins Regular";
+  src: url("../assets/webfonts/poppins/Poppins-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Poppins Medium";
+  src: url("../assets/webfonts/poppins/Poppins-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Poppins SemiBold";
+  src: url("../assets/webfonts/poppins/Poppins-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Poppins Bold";
+  src: url("../assets/webfonts/poppins/Poppins-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Poppins ExtraBold";
+  src: url("../assets/webfonts/poppins/Poppins-ExtraBold.ttf")
+    format("truetype");
+  font-weight: 800;
+  font-style: normal;
+}
+
+// Bebas Neue Font Family
+
+@font-face {
+  font-family: "Bebas Neue";
+  src: url("../assets/webfonts/bebas-neue/BebasNeue-Regular.ttf")
+    format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Bebas Neue Bold";
+  src: url("../assets/webfonts/bebas-neue/BebasNeueBold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Bebas Neue Light";
+  src: url("../assets/webfonts/bebas-neue/BebasNeueLight.ttf")
+    format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Bebas Neue Medium";
+  src: url("../assets/webfonts/bebas-neue/BebasNeueMedium.ttf")
+    format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+// Roxborough CF Font Family
+@font-face {
+  font-family: "Roxborough-CF-Regular";
+  src: url("../assets/webfonts/roxborough-cf/RoxboroughCF-Regular.otf")
+    format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Roxborough-CF-Bold";
+  src: url("../assets/webfonts/roxborough-cf/RoxboroughCF-Bold.otf")
+    format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Roxborough-CF-Medium";
+  src: url("../assets/webfonts/roxborough-cf/RoxboroughCF-Medium.otf")
+    format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Roxborough-CF-SemiBold";
+  src: url("../assets/webfonts/roxborough-cf/RoxboroughCF-SemiBold.otf")
+    format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+
+body {
+  font-family: $font-poppins;
+  font-size: 16px;
+  padding: 0;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+ul,
+li,
+ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+input:focus {
+  color: $dark-gray;
+  outline: none;
+}
+
+input {
+  &::placeholder {
+    color: #767771;
+  }
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: $font-poppins;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+  padding: 0;
+}
