@@ -124,6 +124,34 @@ $(document).ready(function () {
   });
 });
 
+// Testimonials Swiper
+var testimonialsSwiper = new Swiper(".testimonialsSwiper", {
+  slidesPerView: 1,
+  spaceBetween: 30,
+  loop: true,
+  autoplay: {
+    delay: 5000,
+    disableOnInteraction: false,
+  },
+  speed: 800,
+  pagination: {
+    el: ".swiper-pagination",
+    clickable: true,
+  },
+  breakpoints: {
+    768: {
+      slidesPerView: 1,
+      spaceBetween: 40,
+    },
+    1024: {
+      slidesPerView: 1,
+      spaceBetween: 50,
+    },
+  },
+  effect: "slide",
+  grabCursor: true,
+});
+
 // select input
 const select = document.getElementById("select-service");
 
